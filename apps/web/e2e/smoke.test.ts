@@ -34,7 +34,7 @@ test("home page renders with the brand fonts", async ({ page }) => {
   const response = await page.goto("/");
 
   expect(response?.status()).toBe(200);
-  await expect(page).toHaveTitle("shipstarter");
+  await expect(page).toHaveTitle("Shipstarter for TanStack Start Core Demo");
   const heading = page.getByRole("heading", {
     level: 1,
     name: "Shipstarter",

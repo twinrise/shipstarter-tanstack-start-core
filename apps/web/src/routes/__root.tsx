@@ -46,10 +46,10 @@ export const Route = createRootRouteWithContext<RouterContext>()({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "shipstarter" },
+      { title: "Shipstarter for TanStack Start Core Demo" },
       {
         name: "description",
-        content: "A full-stack TanStack Start app built with shipstarter.",
+        content: "A full-stack TanStack Start app built with Shipstarter.",
       },
     ],
     links: [
