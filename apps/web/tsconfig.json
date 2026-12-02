@@ -1,0 +1,22 @@
+{
+  "extends": "@repo/typescript-config/tanstack-start.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "strictNullChecks": true
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": [
+    "node_modules",
+    ".output",
+    ".nitro",
+    ".vercel",
+    ".wrangler",
+    "dist",
+    "playwright-report",
+    "test-results",
+    "oxlint.config.ts",
+    "src/routeTree.gen.ts"
+  ]
+}

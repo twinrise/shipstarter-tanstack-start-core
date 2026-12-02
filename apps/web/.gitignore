@@ -1,0 +1,12 @@
+# Build output
+.output/
+.nitro/
+.vercel/
+.wrangler/
+.tanstack/
+dist/
+
+# Playwright
+playwright-report/
+test-results/
+blob-report/

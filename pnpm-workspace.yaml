@@ -1,0 +1,13 @@
+packages:
+  - apps/*
+  - packages/*
+  - tooling/*
+
+engineStrict: true
+# Only install releases that have been public for at least a day.
+minimumReleaseAge: 1440
+
+# Packages allowed to run install scripts. Both download native binaries.
+allowBuilds:
+  esbuild: true # Vite
+  workerd: true # Cloudflare Vite plugin and Wrangler
