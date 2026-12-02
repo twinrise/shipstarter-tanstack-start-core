@@ -19,6 +19,7 @@ The web app uses Tailwind CSS 4 and shadcn/ui on Base UI. The neutrals come from
 | --- | --- |
 | [Maxh3: MiniMax H3 AI video generator](https://maxh3.io/) | Generate 4–15 s AI videos with MiniMax H3 (Hailuo 3) at native 2K with stereo audio, from text, images, video or audio references, then edit them by describing the change. |
 | [H3img: MiniMax H3 Image AI image generator](https://h3img.app/) | Generate and edit native 4K AI images with MiniMax H3 Image, with up to 16 reference images in one scene and edits you describe in words. |
+| [AI Rap Video: two-photo AI rap video generator](https://rapvideoai.io/) | Turn two photos into an AI rap video: the AI writes an original rap around your subject and stages you and a friend in the Hotel Lobby trend or 7 other sets. No app, ready in minutes. |
 
 See them all on [twinrise.github.io](https://twinrise.github.io/).
 
