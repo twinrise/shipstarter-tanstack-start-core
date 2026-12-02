@@ -2,7 +2,7 @@
 
 The Shipstarter core: a TypeScript monorepo for a full-stack [TanStack Start](https://tanstack.com/start) app with a typed API and a themeable design system. Start every new product from here.
 
-**Live demo:** <https://tanstack-start-core-demo.shipstarter.dev>, running on Cloudflare Workers.
+**[Live demo](https://tanstack-start-core-demo.shipstarter.dev)**, running on Cloudflare Workers.
 
 | Path | What it is |
 | --- | --- |
